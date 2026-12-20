@@ -1,0 +1,21 @@
+:root{--bg:#070d1c;--panel:#101a30;--line:#24324f;--text:#eef3fc;--sub:#b3c0d8;--accent:#8ab6ff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+main,header,footer{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding-top:32px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
+nav a{padding:8px 0}
+.brand{font-weight:700;color:var(--text);text-decoration:none}
+h1{font-size:30px;line-height:1.35;margin:36px 0 8px}
+h2{font-size:21px;line-height:1.5;margin:44px 0 10px}
+h3{font-size:17px;margin:24px 0 4px}
+p,ul{margin:0 0 14px}ul{padding-left:1.3em}li{margin-bottom:6px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.sub{color:var(--sub)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.box>:last-child{margin-bottom:0}
+.mail{font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.todo{background:#ffd75e;color:#1b1400;padding:1px 6px;border-radius:4px}
+footer{margin-top:56px;padding-top:20px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
